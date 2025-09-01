@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/notices")
+@RequestMapping("/api/notices")
 public class NoticeController {
 
     @Autowired
@@ -21,7 +21,7 @@ public class NoticeController {
        return new ResponseEntity<>(noticeService.addNotice(notice), HttpStatus.OK);
     }
 
-    @GetMapping("/get")
+    @GetMapping("/all")
     public ResponseEntity<List<Notice>> getAllNotices() {
         return new ResponseEntity<>(noticeService.getAllNotices(), HttpStatus.OK);
     }
