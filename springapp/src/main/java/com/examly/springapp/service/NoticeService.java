@@ -20,4 +20,15 @@ public class NoticeService {
     public Notice addNotice(Notice notice) {
         return noticeRepository.save(notice);
     }
+
+    public void deleteNotice(Long id) {
+        if (noticeRepository.existsById((long) id))
+         {
+            noticeRepository.deleteById((long) id);
+        } 
+        else 
+        {
+            throw new RuntimeException("Notice not found with id " + id);
+        }
+}
 }

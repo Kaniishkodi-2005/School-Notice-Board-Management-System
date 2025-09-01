@@ -25,5 +25,15 @@ public class NoticeController {
     public ResponseEntity<List<Notice>> getAllNotices() {
         return new ResponseEntity<>(noticeService.getAllNotices(), HttpStatus.OK);
     }
+
+    @DeleteMapping("/delete/{id}")
+    public ResponseEntity<Void> deleteNotice(@PathVariable Long id) {
+        try {
+            noticeService.deleteNotice(id);
+            return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+        } catch (RuntimeException e) {
+            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+        }
+    }
 }
 
