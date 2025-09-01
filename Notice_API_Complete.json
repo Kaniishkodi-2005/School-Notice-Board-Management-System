@@ -1,0 +1,99 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "Notice API Complete",
+  "dateExported": "2024-01-01T00:00:00.000Z",
+  "version": "1.1",
+  "folders": [],
+  "requests": [
+    {
+      "id": "1",
+      "colId": "notice-api-complete",
+      "containerId": "",
+      "name": "Create Notice",
+      "url": "http://localhost:8080/api/notices/add",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2024-01-01T00:00:00.000Z",
+      "modified": "2024-01-01T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"noticeTitle\": \"System Maintenance Notice\",\n  \"noticeContent\": \"The system will be under maintenance on Sunday from 2 AM to 6 AM. Please save your work before this time.\",\n  \"noticeDate\": \"2024-01-21\",\n  \"noticeCategory\": \"Maintenance\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "id": "2",
+      "colId": "notice-api-complete",
+      "containerId": "",
+      "name": "Get All Notices",
+      "url": "http://localhost:8080/api/notices/all",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2024-01-01T00:00:00.000Z",
+      "modified": "2024-01-01T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "id": "3",
+      "colId": "notice-api-complete",
+      "containerId": "",
+      "name": "Get Notice by ID",
+      "url": "http://localhost:8080/api/notices/1",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2024-01-01T00:00:00.000Z",
+      "modified": "2024-01-01T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "id": "4",
+      "colId": "notice-api-complete",
+      "containerId": "",
+      "name": "Update Notice",
+      "url": "http://localhost:8080/api/notices/update/1",
+      "method": "PUT",
+      "sortNum": 40000,
+      "created": "2024-01-01T00:00:00.000Z",
+      "modified": "2024-01-01T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"noticeTitle\": \"Updated: System Maintenance Notice\",\n  \"noticeContent\": \"UPDATED: The system maintenance has been rescheduled to Monday from 1 AM to 4 AM. Please plan accordingly.\",\n  \"noticeDate\": \"2024-01-22\",\n  \"noticeCategory\": \"Maintenance - Updated\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "id": "5",
+      "colId": "notice-api-complete",
+      "containerId": "",
+      "name": "Delete Notice",
+      "url": "http://localhost:8080/api/notices/delete/1",
+      "method": "DELETE",
+      "sortNum": 50000,
+      "created": "2024-01-01T00:00:00.000Z",
+      "modified": "2024-01-01T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    }
+  ]
+}

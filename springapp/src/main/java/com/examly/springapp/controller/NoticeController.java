@@ -26,6 +26,26 @@ public class NoticeController {
         return new ResponseEntity<>(noticeService.getAllNotices(), HttpStatus.OK);
     }
 
+    @GetMapping("/{id}")
+    public ResponseEntity<Notice> getNoticeById(@PathVariable Long id) {
+        try {
+            Notice notice = noticeService.getNoticeById(id);
+            return new ResponseEntity<>(notice, HttpStatus.OK);
+        } catch (RuntimeException e) {
+            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+        }
+    }
+
+    @PutMapping("/update/{id}")
+    public ResponseEntity<Notice> updateNotice(@PathVariable Long id, @RequestBody Notice notice) {
+        try {
+            Notice updatedNotice = noticeService.updateNotice(id, notice);
+            return new ResponseEntity<>(updatedNotice, HttpStatus.OK);
+        } catch (RuntimeException e) {
+            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+        }
+    }
+
     @DeleteMapping("/delete/{id}")
     public ResponseEntity<Void> deleteNotice(@PathVariable Long id) {
         try {
