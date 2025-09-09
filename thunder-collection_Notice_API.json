@@ -6,94 +6,52 @@
   "folders": [],
   "requests": [
     {
-      "id": "1",
-      "colId": "notice-api",
-      "containerId": "",
       "name": "Add Notice",
       "url": "http://localhost:8080/api/notices/add",
       "method": "POST",
-      "sortNum": 10000,
-      "created": "2024-01-01T00:00:00.000Z",
-      "modified": "2024-01-01T00:00:00.000Z",
       "headers": [
         {
           "name": "Content-Type",
           "value": "application/json"
         }
       ],
-      "params": [],
       "body": {
         "type": "json",
-        "raw": "{\n  \"noticeTitle\": \"Important Announcement\",\n  \"noticeContent\": \"This is a sample notice content for testing purposes.\",\n  \"noticeDate\": \"2024-01-15\",\n  \"noticeCategory\": \"General\"\n}",
-        "form": []
-      },
-      "tests": []
+        "raw": "{\n  \"noticeTitle\": \"Sample Notice Title\",\n  \"noticeContent\": \"This is a sample notice content\",\n  \"noticeDate\": \"2024-01-01\",\n  \"noticeCategory\": \"General\"\n}"
+      }
     },
     {
-      "id": "2",
-      "colId": "notice-api",
-      "containerId": "",
       "name": "Get All Notices",
       "url": "http://localhost:8080/api/notices/all",
       "method": "GET",
-      "sortNum": 20000,
-      "created": "2024-01-01T00:00:00.000Z",
-      "modified": "2024-01-01T00:00:00.000Z",
-      "headers": [],
-      "params": [],
-      "tests": []
+      "headers": []
     },
     {
-      "id": "3",
-      "colId": "notice-api",
-      "containerId": "",
       "name": "Get Notice by ID",
       "url": "http://localhost:8080/api/notices/1",
       "method": "GET",
-      "sortNum": 30000,
-      "created": "2024-01-01T00:00:00.000Z",
-      "modified": "2024-01-01T00:00:00.000Z",
-      "headers": [],
-      "params": [],
-      "tests": []
+      "headers": []
     },
     {
-      "id": "4",
-      "colId": "notice-api",
-      "containerId": "",
       "name": "Update Notice",
       "url": "http://localhost:8080/api/notices/update/1",
       "method": "PUT",
-      "sortNum": 40000,
-      "created": "2024-01-01T00:00:00.000Z",
-      "modified": "2024-01-01T00:00:00.000Z",
       "headers": [
         {
           "name": "Content-Type",
           "value": "application/json"
         }
       ],
-      "params": [],
       "body": {
         "type": "json",
-        "raw": "{\n  \"noticeTitle\": \"Updated Notice Title\",\n  \"noticeContent\": \"This notice has been updated with new content.\",\n  \"noticeDate\": \"2024-01-20\",\n  \"noticeCategory\": \"Updated\"\n}",
-        "form": []
-      },
-      "tests": []
+        "raw": "{\n  \"noticeTitle\": \"Updated Notice Title\",\n  \"noticeContent\": \"This is updated notice content\",\n  \"noticeDate\": \"2024-01-02\",\n  \"noticeCategory\": \"Updated\"\n}"
+      }
     },
     {
-      "id": "5",
-      "colId": "notice-api",
-      "containerId": "",
       "name": "Delete Notice",
       "url": "http://localhost:8080/api/notices/delete/1",
       "method": "DELETE",
-      "sortNum": 50000,
-      "created": "2024-01-01T00:00:00.000Z",
-      "modified": "2024-01-01T00:00:00.000Z",
-      "headers": [],
-      "params": [],
-      "tests": []
+      "headers": []
     }
   ]
 }

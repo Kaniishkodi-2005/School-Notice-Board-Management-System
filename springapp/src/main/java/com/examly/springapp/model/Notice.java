@@ -4,33 +4,50 @@ import javax.persistence.*;
 
 
 @Entity
+@Table(name = "notice")
 public class Notice {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    @Column(name = "notice_id")
+    private Long noticeId;
     
+    @Column(name = "notice_title")
     private String noticeTitle;
+    
+    @Column(name = "notice_content")
     private String noticeContent;
+    
+    @Column(name = "notice_date")
     private String noticeDate;
+    
+    @Column(name = "notice_category")
     private String noticeCategory;
 
     public Notice() {
     }
 
-    public Notice(Long id, String noticeTitle, String noticeContent, String noticeDate, String noticeCategory) {
-        this.id = id;
+    public Notice(Long noticeId, String noticeTitle, String noticeContent, String noticeDate, String noticeCategory) {
+        this.noticeId = noticeId;
         this.noticeTitle = noticeTitle;
         this.noticeContent = noticeContent;
         this.noticeDate = noticeDate;
         this.noticeCategory = noticeCategory;
     }
 
+    public Long getNoticeId() {
+        return noticeId;
+    }
+
+    public void setNoticeId(Long noticeId) {
+        this.noticeId = noticeId;
+    }
+
     public Long getId() {
-        return id;
+        return noticeId;
     }
 
     public void setId(Long id) {
-        this.id = id;
+        this.noticeId = id;
     }
 
     public String getNoticeTitle() {
