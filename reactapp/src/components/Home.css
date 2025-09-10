@@ -1,21 +1,38 @@
 .home {
-  text-align: center;
-  padding: 20px;
+ display: flex;
+ flex-direction: column;
+ justify-content: center; /* Center vertically */
+ align-items: center;   /* Center horizontally */
+ height: 60vh;       /*Take most of the screen height */
+ /* text-align: center; */
+}
+
+.home h1 {
+ font-size: 2rem;
+ font-weight: bold;
+ margin-bottom: 30px;   /* Space between heading and buttons */
+ color: #222;
 }
 
 .home nav {
-  margin-top: 20px;
+ display: flex;
+ gap: 25px;        /* Space between buttons */
 }
 
 .home nav a {
-  margin: 0 10px;
-  padding: 10px 20px;
-  background-color: #007bff;
-  color: white;
-  text-decoration: none;
-  border-radius: 5px;
+ margin: 0;
+ padding: 12px 24px;
+ background-color: #007bff;
+ color: white;
+ text-decoration: none;
+ border-radius: 8px;
+ font-size: 1rem;
+ font-weight: 500;
+ transition: background 0.3s, transform 0.2s;
 }
 
 .home nav a:hover {
-  background-color: #0056b3;
+ background-color: #0056b3;
+ transform: scale(1.05);  /* Slight zoom on hover */
 }
+
