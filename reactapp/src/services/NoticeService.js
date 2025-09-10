@@ -24,4 +24,5 @@ class NoticeService {
   }
 }
 
-export default new NoticeService();
+const noticeService = new NoticeService();
+export default noticeService;
